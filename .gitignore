@@ -1,55 +1,55 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
+# =========================
+# ESP32 / Arduino Build Outputs
+# =========================
+build/
 *.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
+*.bin
 *.hex
+*.map
+*.a
+*.o
+*.obj
+*.out
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# =========================
+# PlatformIO (If you migrate later)
+# =========================
+.pio/
+.pioenvs/
+.piolibdeps/
+*.ipch
+pio_crash.log
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# =========================
+# VS Code & Editor Configurations
+# =========================
+# Ignore workspace configs as paths are usually machine-specific
+.vscode/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+*.bak
 
-# debug information files
-*.dwo
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =========================
+# Security / Secrets
+# =========================
+# NEVER commit Wi-Fi credentials, API keys, or custom UUIDs!
+# Keep them in a separate header file and include it in your main sketch.
+secrets.h
+config_local.h
